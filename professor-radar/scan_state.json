@@ -1,21 +1,21 @@
 {
   "sources": {
     "uc": {
-      "listing_sha256": "328a8ef77fb4665e168d62efe07024eb7957e65bd75a53e276ba6b4316161379",
+      "listing_sha256": "2a7c70e446969d104e99087a6eb5fcef96458b86ae7d7bf9377565585719b817",
       "positions": []
     },
     "up": {
-      "listing_sha256": "4d87ee1bf23d44acaadee83eef15473bb2587727e0b983d1d236e51ab2304e3f",
+      "listing_sha256": "a61c5b5d0d7e9a44e94f8cc51e396488e37ed9dc03f579fecb5b294afc6b8d1d",
       "positions": []
     },
     "ulisboa": {
-      "listing_sha256": "27b7ba363c2805d785d748ed5637aef5b4ee7a86337fffeb95245dad8fdc0689",
+      "listing_sha256": "8c87c825ba63dedd3a89e8e0489218fbd8b21e4d585e105c315068a66943863e",
       "positions": []
     },
     "nova": {},
     "uminho": {},
     "uaveiro": {
-      "listing_sha256": "140768488e31ff1cfdb5f45d3c70308a5e73f6abdd92eee10a3d3d70310207f1",
+      "listing_sha256": "ddd7c160327d5c3796b586bc89c016cc1dcf1640e913c6ce5b0096af5deafb10",
       "positions": []
     }
   }
